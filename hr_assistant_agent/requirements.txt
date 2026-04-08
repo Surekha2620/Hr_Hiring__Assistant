@@ -1,0 +1,9 @@
+google-adk==1.14.0
+langchain-community==0.3.27
+wikipedia==1.4.0
+google-auth-oauthlib
+google-api-python-client
+google-auth-httplib2
+pypdf
+python-docx
+psycopg2-binary

@@ -1,0 +1,22 @@
+# Environment variables (API keys, DB passwords, secrets)
+.env
+
+# Google credentials and tokens
+token.json
+credentials.json
+
+# ADK session data
+.adk/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Logs
+*.log
+
+# Docker
+.dockerignore
